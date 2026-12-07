@@ -1,5 +1,12 @@
 # danta-photoshop-plugin
 
+## SANWEI AI STUDIO · AI 修图插件
+
+支持生图平台、RunningHub 和 ComfyUI，内置 210 个提示词预设，可从 Photoshop 选区生成并把结果放回图层。
+
+**[下载 Windows x64 安装包（v0.2.25）](https://github.com/dantaphotograph-ux/danta-photoshop-plugin/releases/download/sanwei-v0.2.25/SANWEI-AI-STUDIO-v0.2.25-Share-Windows.zip)** · [安装与使用说明](SANWEI/README.md)
+
+
 ## 蛋挞一键中性灰插件 · 下载安装
 
 **[下载 Windows x64 安装包（v1.17.0）](https://github.com/dantaphotograph-ux/danta-photoshop-plugin/releases/download/v1.17.0/Danta-Photoshop-Plugin-1.17.0-Windows-x64.ccx)**
