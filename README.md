@@ -1,6 +1,6 @@
-# danta-photoshop-plugin
+# 蛋挞一键中性灰插件
 
-## 蛋挞一键中性灰插件 · 下载安装
+## 下载与安装
 
 **[下载 Windows x64 安装包（v1.17.0）](https://github.com/dantaphotograph-ux/danta-photoshop-plugin/releases/download/v1.17.0/Danta-Photoshop-Plugin-1.17.0-Windows-x64.ccx)**
 
